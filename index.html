@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>mihi Ukraine — Каталог та замовлення</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Шапка профиля -->
+    <header class="profile-header">
+      <img src="images/logo.jpg" alt="mihi Ukraine" class="avatar" onerror="this.style.display='none'">
+      <h1>mihi Ukraine</h1>
+      <p class="subtitle">Офіційна продукція • Знижки та акції</p>
+
+      <div class="top-links">
+        <a href="https://mihi.care/ua/?referral_code=100001" target="_blank" rel="noopener" class="btn btn-primary">
+          Реєстрація та знижка в mihi
+        </a>
+        <a href="https://t.me/filatov0709" target="_blank" rel="noopener" class="btn btn-secondary">
+          Написати в Telegram
+        </a>
+      </div>
+    </header>
+
+    <!-- Инструкция по оформлению заказа -->
+    <section class="instruction-card">
+      <h2>Як оформити замовлення</h2>
+      <ol>
+        <li>Натисніть кнопку <strong>«Замовити»</strong> під потрібним товаром — товар уже додано до кошика на сайті.</li>
+        <li>Заповніть дані для доставки та оплати безпосередньо на сайті.</li>
+        <li><strong>Усі дані вносьте англійською мовою.</strong></li>
+        <li>У рядках <strong>«Вулиця»</strong> та <strong>«Номер будинка»</strong> вкажіть адресу відділення Нової Пошти, куди потрібно доставити замовлення.</li>
+        <li>У рядку <strong>«Додаткова інформація»</strong> вкажіть номер відділення Нової Пошти — наприклад: <code>12 відділення НП</code>.</li>
+        <li>Якщо потрібна допомога, натисніть <strong>«Написати в Telegram»</strong>.</li>
+      </ol>
+    </section>
+
+    <!-- Поиск по артикулу или названию -->
+    <div class="search-box">
+      <input
+        type="text"
+        id="searchInput"
+        placeholder="Пошук за назвою або артикулом..."
+        autocomplete="off"
+      >
+    </div>
+
+    <!-- Карточки товаров -->
+    <main id="productsGrid" class="products-grid"></main>
+    <p id="emptyMessage" class="empty-message" hidden>Нічого не знайдено за вашим запитом.</p>
+
+    <footer class="footer">
+      <p>© mihi Ukraine</p>
+    </footer>
+  </div>
+
+  <script src="products.js"></script>
+</body>
+</html>

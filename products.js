@@ -1,0 +1,120 @@
+const PRODUCTS = [
+    // --- ЯЧЕЙКА 01: Face Architect ---
+    {
+        code: "Face Architect",
+        title: "Face Architect — Інноваційний антивіковий догляд",
+        description: "Відновлення молодості та чіткого контуру обличчя. Товар додається до кошика за посиланням замовлення.",
+        image: "images/face-architect.webp",
+        orderUrl: "https://mihi.care/multiple/customer-purchase/d84cd0c92de7ddeb88b562617f9715b4b44d6934ba21b316946233497e1e4782?referral_code=100001",
+        orderText: "Замовити",
+        detailsUrl: "https://mihi.care/ua/face-architect?referral_code=100001",
+        detailsText: "Дізнатися більше"
+    },
+    // --- ЯЧЕЙКА 02: Skin Renew ---
+    {
+        code: "Skin Renew",
+        title: "Skin Renew",
+        description: "Глибоке очищення, відлущування та оновлення шкіри. Покращує її текстуру та колір шкіри, зменшує видимість пор та прояв вікових змін.",
+        image: "images/skin_renew.jpg",
+        orderUrl: "https://mihi.care/multiple/customer-purchase/8bee5108d608bd09a58f0783907551e9ea1f4ae3810c3ab75c9e8708c12680fd?referral_code=100001",
+        orderText: "Замовити",
+        detailsUrl: "https://mihi.care/renew?referral_code=100001",
+        detailsText: "Дізнатися більше"
+    },
+
+    // --- ЯЧЕЙКА 03: Collagen Essence ---
+    {
+        code: "Арт. 100244",
+        title: "Collagen Essence",
+        description: "Рідкий морський колаген + 12 вітамінів",
+        image: "images/collagen_essence.jpg",
+        orderUrl: "https://mihi.care/multiple/customer-purchase/c1fb284196fba06cf7f2a3e2959f2213b7d586f522dcbec9473be0a35b9f70fa?referral_code=100001",
+        orderText: "Замовити",
+        detailsUrl: "https://mihi.care/ua/p-2909-100244?referral_code=100001&fbclid=IwY2xjawWA07pleHRuA2FlbQIxMABwZG9mAWJyaWQRMVpGemp4S09yMkdBa2liMGhzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfnY3Ix5o0J45RL8Rep2TkJ_HuJWqK7OdL_MyPsL8xURBxagG0GwVLdnzMOkE_aem_F7XEjUydqdQeEqiiuWVtuA",
+        detailsText: "Дізнатися більше"
+    },
+
+    // --- ЗАГОТОВКИ ПОД БУДУЩИЕ ТОВАРЫ (ЯЧЕЙКИ 04–30) ---
+    { code: "", title: "", description: "", image: "images/product-04.webp", orderUrl: "", orderText: "Замовити", detailsUrl: "", detailsText: "Дізнатися більше" },
+    { code: "", title: "", description: "", image: "images/product-05.webp", orderUrl: "", orderText: "Замовити", detailsUrl: "", detailsText: "Дізнатися більше" },
+    { code: "", title: "", description: "", image: "images/product-06.webp", orderUrl: "", orderText: "Замовити", detailsUrl: "", detailsText: "Дізнатися більше" },
+    { code: "", title: "", description: "", image: "images/product-07.webp", orderUrl: "", orderText: "Замовити", detailsUrl: "", detailsText: "Дізнатися більше" },
+    { code: "", title: "", description: "", image: "images/product-08.webp", orderUrl: "", orderText: "Замовити", detailsUrl: "", detailsText: "Дізнатися більше" },
+    { code: "", title: "", description: "", image: "images/product-09.webp", orderUrl: "", orderText: "Замовити", detailsUrl: "", detailsText: "Дізнатися більше" },
+    { code: "", title: "", description: "", image: "images/product-10.webp", orderUrl: "", orderText: "Замовити", detailsUrl: "", detailsText: "Дізнатися більше" },
+    { code: "", title: "", description: "", image: "images/product-11.webp", orderUrl: "", orderText: "Замовити", detailsUrl: "", detailsText: "Дізнатися більше" },
+    { code: "", title: "", description: "", image: "images/product-12.webp", orderUrl: "", orderText: "Замовити", detailsUrl: "", detailsText: "Дізнатися більше" },
+    { code: "", title: "", description: "", image: "images/product-13.webp", orderUrl: "", orderText: "Замовити", detailsUrl: "", detailsText: "Дізнатися більше" },
+    { code: "", title: "", description: "", image: "images/product-14.webp", orderUrl: "", orderText: "Замовити", detailsUrl: "", detailsText: "Дізнатися більше" },
+    { code: "", title: "", description: "", image: "images/product-15.webp", orderUrl: "", orderText: "Замовити", detailsUrl: "", detailsText: "Дізнатися більше" },
+    { code: "", title: "", description: "", image: "images/product-16.webp", orderUrl: "", orderText: "Замовити", detailsUrl: "", detailsText: "Дізнатися більше" },
+    { code: "", title: "", description: "", image: "images/product-17.webp", orderUrl: "", orderText: "Замовити", detailsUrl: "", detailsText: "Дізнатися більше" },
+    { code: "", title: "", description: "", image: "images/product-18.webp", orderUrl: "", orderText: "Замовити", detailsUrl: "", detailsText: "Дізнатися більше" },
+    { code: "", title: "", description: "", image: "images/product-19.webp", orderUrl: "", orderText: "Замовити", detailsUrl: "", detailsText: "Дізнатися більше" },
+    { code: "", title: "", description: "", image: "images/product-20.webp", orderUrl: "", orderText: "Замовити", detailsUrl: "", detailsText: "Дізнатися більше" },
+    { code: "", title: "", description: "", image: "images/product-21.webp", orderUrl: "", orderText: "Замовити", detailsUrl: "", detailsText: "Дізнатися більше" },
+    { code: "", title: "", description: "", image: "images/product-22.webp", orderUrl: "", orderText: "Замовити", detailsUrl: "", detailsText: "Дізнатися більше" },
+    { code: "", title: "", description: "", image: "images/product-23.webp", orderUrl: "", orderText: "Замовити", detailsUrl: "", detailsText: "Дізнатися більше" },
+    { code: "", title: "", description: "", image: "images/product-24.webp", orderUrl: "", orderText: "Замовити", detailsUrl: "", detailsText: "Дізнатися більше" },
+    { code: "", title: "", description: "", image: "images/product-25.webp", orderUrl: "", orderText: "Замовити", detailsUrl: "", detailsText: "Дізнатися більше" },
+    { code: "", title: "", description: "", image: "images/product-26.webp", orderUrl: "", orderText: "Замовити", detailsUrl: "", detailsText: "Дізнатися більше" },
+    { code: "", title: "", description: "", image: "images/product-27.webp", orderUrl: "", orderText: "Замовити", detailsUrl: "", detailsText: "Дізнатися більше" },
+    { code: "", title: "", description: "", image: "images/product-28.webp", orderUrl: "", orderText: "Замовити", detailsUrl: "", detailsText: "Дізнатися більше" },
+    { code: "", title: "", description: "", image: "images/product-29.webp", orderUrl: "", orderText: "Замовити", detailsUrl: "", detailsText: "Дізнатися більше" },
+    { code: "", title: "", description: "", image: "images/product-30.webp", orderUrl: "", orderText: "Замовити", detailsUrl: "", detailsText: "Дізнатися більше" }
+];
+
+// --- ЛОГИКА ОТРИСОВКИ И ПОИСКА ---
+const grid = document.getElementById("productsGrid");
+const searchInput = document.getElementById("searchInput");
+const emptyMessage = document.getElementById("emptyMessage");
+
+function renderProducts(filter = "") {
+    const query = filter.trim().toLowerCase();
+    grid.innerHTML = "";
+
+    const activeProducts = PRODUCTS.filter(item => item.title.trim() !== "");
+    const filtered = activeProducts.filter(item => {
+        const haystack = `${item.code} ${item.title} ${item.description}`.toLowerCase();
+        return haystack.includes(query);
+    });
+
+    emptyMessage.hidden = filtered.length > 0;
+
+    filtered.forEach(item => {
+        const card = document.createElement("article");
+        card.className = "product-card";
+
+        const imageHtml = item.image
+            ? `<div class="product-image-wrap"><img src="${item.image}" alt="${item.title}" loading="lazy" onerror="this.parentElement.style.display='none'"></div>`
+            : "";
+
+        const codeHtml = item.code ? `<span class="product-code">${item.code}</span>` : "";
+
+        const orderBtn = item.orderUrl
+            ? `<a href="${item.orderUrl}" target="_blank" rel="noopener" class="btn btn-primary">${item.orderText || "Замовити"}</a>`
+            : "";
+
+        const detailsBtn = item.detailsUrl
+            ? `<a href="${item.detailsUrl}" target="_blank" rel="noopener" class="btn btn-outline">${item.detailsText || "Дізнатися більше"}</a>`
+            : "";
+
+        card.innerHTML = `
+      ${imageHtml}
+      <div class="product-body">
+        ${codeHtml}
+        <h2 class="product-title">${item.title}</h2>
+        <p class="product-desc">${item.description}</p>
+        <div class="product-actions">
+          ${orderBtn}
+          ${detailsBtn}
+        </div>
+      </div>
+    `;
+
+        grid.appendChild(card);
+    });
+}
+
+searchInput.addEventListener("input", (e) => renderProducts(e.target.value));
+renderProducts();
