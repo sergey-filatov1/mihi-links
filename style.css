@@ -239,3 +239,88 @@ body {
     color: #8a847b;
     margin-top: 24px;
 }
+
+/* === СЕТКА ТОВАРОВ: 5 В РЯД НА ПК, 2 В РЯД НА МОБИЛЬНОМ === */
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 14px;
+    align-items: stretch;
+    width: min(1280px, calc(100vw - 24px));
+    margin-left: 50%;
+    transform: translateX(-50%);
+}
+
+@media (max-width: 1100px) {
+    .products-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 640px) {
+    .products-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+        width: 100%;
+        margin-left: 0;
+        transform: none;
+    }
+}
+
+.product-card {
+    height: 100%;
+}
+
+.product-image-wrap {
+    max-height: 240px;
+}
+
+.product-body {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 12px;
+}
+
+.product-title {
+    font-size: 15px;
+}
+
+.product-desc {
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.product-actions {
+    margin-top: auto;
+    gap: 6px;
+}
+
+.btn {
+    padding: 9px 10px;
+    font-size: 13px;
+}
+
+@media (max-width: 640px) {
+    .product-image-wrap {
+        max-height: 190px;
+    }
+
+    .product-body {
+        padding: 10px;
+    }
+
+    .product-title {
+        font-size: 14px;
+    }
+
+    .product-desc {
+        font-size: 12px;
+        margin-bottom: 10px;
+    }
+
+    .btn {
+        padding: 8px 8px;
+        font-size: 12px;
+    }
+}

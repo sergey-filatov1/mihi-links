@@ -61,7 +61,7 @@ const PRODUCTS = [
     // --- ЯЧЕЙКА 06: Retinol_Plant ---
     {
         code: "210444",
-        title: "Retinol_Plant",
+        title: "Retinol Plant",
         description: "Набір з шести продуктів",
         image: "images/retinol_plant.jpg",
         orderUrl: "https://mihi.care/multiple/customer-purchase/034f27ad772530036e9ec73cee2f7d1087d0dd00861699564ea47074a9efaaa4?referral_code=100001",
@@ -70,7 +70,19 @@ const PRODUCTS = [
         detailsText: "Дізнатися більше"
     },
 
-    // --- ЗАГОТОВКИ ПОД БУДУЩИЕ ТОВАРЫ (ЯЧЕЙКИ 07–30) ---
+    // --- ЯЧЕЙКА 07: Just_for_man ---
+    {
+        code: "210613",
+        title: "Just for man",
+        description: "Впевненість у кожному русі",
+        image: "images/just_for_man.jpg",
+        orderUrl: "https://mihi.care/multiple/customer-purchase/e7ac61d3c089cead8159a43a9520295f2b7f627729e4b6f9b8368683ddb26dc5?referral_code=100001",
+        orderText: "Замовити",
+        detailsUrl: "https://mihi.care/ua/p-2904-210613/man?referral_code=100001",
+        detailsText: "Дізнатися більше"
+    },
+
+    // --- ЗАГОТОВКИ ПОД БУДУЩИЕ ТОВАРЫ (ЯЧЕЙКИ 08–30) ---
     { code: "", title: "", description: "", image: "images/product-05.webp", orderUrl: "", orderText: "Замовити", detailsUrl: "", detailsText: "Дізнатися більше" },
     { code: "", title: "", description: "", image: "images/product-06.webp", orderUrl: "", orderText: "Замовити", detailsUrl: "", detailsText: "Дізнатися більше" },
     { code: "", title: "", description: "", image: "images/product-07.webp", orderUrl: "", orderText: "Замовити", detailsUrl: "", detailsText: "Дізнатися більше" },
