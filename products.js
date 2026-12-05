@@ -22,7 +22,19 @@ const PRODUCTS = [
         detailsText: "Дізнатися більше"
     },
 
-    // --- ЯЧЕЙКА 03: Collagen Essence ---
+    // --- ЯЧЕЙКА 03: Matrix ---
+    {
+        code: "Matrix",
+        title: "Matrix",
+        description: "Три вектори молодості вашої шкіри",
+        image: "images/matrix.jpg",
+        orderUrl: "https://mihi.care/multiple/customer-purchase/db00c571934eee31bf3b6370a11b8864f1b80ec052959c87b7d9441e2c511e8c?referral_code=100001",
+        orderText: "Замовити",
+        detailsUrl: "https://mihi.care/ua/peptide-matrix?referral_code=100001",
+        detailsText: "Дізнатися більше"
+    },
+
+    // --- ЯЧЕЙКА 04: Collagen Essence ---
     {
         code: "Арт. 100244",
         title: "Collagen Essence",
@@ -34,8 +46,7 @@ const PRODUCTS = [
         detailsText: "Дізнатися більше"
     },
 
-    // --- ЗАГОТОВКИ ПОД БУДУЩИЕ ТОВАРЫ (ЯЧЕЙКИ 04–30) ---
-    { code: "", title: "", description: "", image: "images/product-04.webp", orderUrl: "", orderText: "Замовити", detailsUrl: "", detailsText: "Дізнатися більше" },
+    // --- ЗАГОТОВКИ ПОД БУДУЩИЕ ТОВАРЫ (ЯЧЕЙКИ 05–30) ---
     { code: "", title: "", description: "", image: "images/product-05.webp", orderUrl: "", orderText: "Замовити", detailsUrl: "", detailsText: "Дізнатися більше" },
     { code: "", title: "", description: "", image: "images/product-06.webp", orderUrl: "", orderText: "Замовити", detailsUrl: "", detailsText: "Дізнатися більше" },
     { code: "", title: "", description: "", image: "images/product-07.webp", orderUrl: "", orderText: "Замовити", detailsUrl: "", detailsText: "Дізнатися більше" },
