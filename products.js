@@ -46,7 +46,31 @@ const PRODUCTS = [
         detailsText: "Дізнатися більше"
     },
 
-    // --- ЗАГОТОВКИ ПОД БУДУЩИЕ ТОВАРЫ (ЯЧЕЙКИ 05–30) ---
+    // --- ЯЧЕЙКА 05: Aragon&Bordeaux ---
+    {
+        code: "Aragon&Bordeaux",
+        title: "Aragon&Bordeaux",
+        description: "Нова колекція ароматів Voyage Collection від mihi",
+        image: "images/aragon&bordeaux.jpg",
+        orderUrl: "https://mihi.care/multiple/customer-purchase/338c3047773c35e018850064cb9f30c7d1406b1c7ab26537606b461be3729585?referral_code=100001",
+        orderText: "Замовити для нього (Aragon)",
+        detailsUrl: "https://mihi.care/multiple/customer-purchase/a6583ed08c7a541a3bfd96c6f7ef7fd1e4f386b0ad3575a317edac0b2fb8c2ce?referral_code=100001",
+        detailsText: "Замовити для неї (Bordeaux)"
+    },
+
+    // --- ЯЧЕЙКА 06: Retinol_Plant ---
+    {
+        code: "210444",
+        title: "Retinol_Plant",
+        description: "Набір з шести продуктів",
+        image: "images/retinol_plant.jpg",
+        orderUrl: "https://mihi.care/multiple/customer-purchase/034f27ad772530036e9ec73cee2f7d1087d0dd00861699564ea47074a9efaaa4?referral_code=100001",
+        orderText: "Замовити",
+        detailsUrl: "https://mihi.care/ua/retinol-plant?referral_code=100001",
+        detailsText: "Дізнатися більше"
+    },
+
+    // --- ЗАГОТОВКИ ПОД БУДУЩИЕ ТОВАРЫ (ЯЧЕЙКИ 07–30) ---
     { code: "", title: "", description: "", image: "images/product-05.webp", orderUrl: "", orderText: "Замовити", detailsUrl: "", detailsText: "Дізнатися більше" },
     { code: "", title: "", description: "", image: "images/product-06.webp", orderUrl: "", orderText: "Замовити", detailsUrl: "", detailsText: "Дізнатися більше" },
     { code: "", title: "", description: "", image: "images/product-07.webp", orderUrl: "", orderText: "Замовити", detailsUrl: "", detailsText: "Дізнатися більше" },
