@@ -82,7 +82,33 @@ const PRODUCTS = [
         detailsText: "Дізнатися більше"
     },
 
-    // --- ЗАГОТОВКИ ПОД БУДУЩИЕ ТОВАРЫ (ЯЧЕЙКИ 08–30) ---
+    // --- ЯЧЕЙКА 08: Weight Control 1 ---
+    {
+        code: "1-й крок",
+        title: "Програма Weight Control",
+        description: "Комплексний підхід до контролю ваги",
+        image: "images/1th krok.jpg",
+        orderUrl: "https://mihi.care/multiple/customer-purchase/f958d3633704e46d767c43b4214dbe8939f985074a13899732745020d15d6fcf?referral_code=100001",
+        orderText: "Замовити перший крок",
+        detailsUrl: "https://mihi.care/ua/weight-control?referral_code=100001",
+        detailsText: "Дізнатися більше про програму"
+    },
+
+    // --- ЯЧЕЙКА 09: Weight Control 2-3 ---
+    {
+        code: "2-й та 3-й-крок",
+        title: "Програма Weight Control",
+        description: "Комплексний підхід до контролю ваги",
+        image: "images/2-3 krok.jpg",
+        orderUrl: "https://mihi.care/multiple/customer-purchase/806bf3f91e2d6cb97b4b958ce7858d3d29eec34a7c2ed595318c0c6c2fd03f01?referral_code=100001",
+        orderText: "Замовити другий крок",
+        detailsUrl: "https://mihi.care/multiple/customer-purchase/dca8165cb6823bd8c5fb0b9c4c0ae35d9fa1f32e3220cbb6d015e7b192f79c7c?referral_code=100001",
+        detailsText: "Замовити третій крок"
+    },
+
+
+
+    // --- ЗАГОТОВКИ ПОД БУДУЩИЕ ТОВАРЫ (ЯЧЕЙКИ 10–30) ---
     { code: "", title: "", description: "", image: "images/product-05.webp", orderUrl: "", orderText: "Замовити", detailsUrl: "", detailsText: "Дізнатися більше" },
     { code: "", title: "", description: "", image: "images/product-06.webp", orderUrl: "", orderText: "Замовити", detailsUrl: "", detailsText: "Дізнатися більше" },
     { code: "", title: "", description: "", image: "images/product-07.webp", orderUrl: "", orderText: "Замовити", detailsUrl: "", detailsText: "Дізнатися більше" },
