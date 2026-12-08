@@ -3,7 +3,7 @@ const PRODUCTS = [
     {
         code: "Face Architect",
         title: "Face Architect — Інноваційний антивіковий догляд",
-        description: "Відновлення молодості та чіткого контуру обличчя. Товар додається до кошика за посиланням замовлення.",
+        description: "Відновлення молодості та чіткого контуру обличчя.",
         image: "images/face-architect.webp",
         orderUrl: "https://mihi.care/multiple/customer-purchase/d84cd0c92de7ddeb88b562617f9715b4b44d6934ba21b316946233497e1e4782?referral_code=100001",
         orderText: "Замовити",
@@ -26,7 +26,7 @@ const PRODUCTS = [
     {
         code: "Matrix",
         title: "Matrix",
-        description: "Три вектори молодості вашої шкіри",
+        description: "4 крока для комплексного догляду",
         image: "images/matrix.jpg",
         orderUrl: "https://mihi.care/multiple/customer-purchase/db00c571934eee31bf3b6370a11b8864f1b80ec052959c87b7d9441e2c511e8c?referral_code=100001",
         orderText: "Замовити",
@@ -74,7 +74,7 @@ const PRODUCTS = [
     {
         code: "210613",
         title: "Just for man",
-        description: "Впевненість у кожному русі",
+        description: "Догляд, що підкреслює чоловічий характер",
         image: "images/just_for_man.jpg",
         orderUrl: "https://mihi.care/multiple/customer-purchase/e7ac61d3c089cead8159a43a9520295f2b7f627729e4b6f9b8368683ddb26dc5?referral_code=100001",
         orderText: "Замовити",
@@ -106,9 +106,19 @@ const PRODUCTS = [
         detailsText: "Замовити третій крок"
     },
 
+    // --- ЯЧЕЙКА 10: Make Up ---
+    {
+        code: "210612",
+        title: "Make Up",
+        description: "Ідея подарунка собі або тій, кого хочеш порадувати",
+        image: "images/make_up.jpg",
+        orderUrl: "https://mihi.care/multiple/customer-purchase/88b380141b2c20ee73988aff74a6be5c797363abc62d465b08b84bcd9f73d6e9?referral_code=100001",
+        orderText: "Замовити",
+        detailsUrl: "https://mihi.care/ua/p-2905-210612/sets?referral_code=100001",
+        detailsText: "Дізнатися більше"
+    },
 
-
-    // --- ЗАГОТОВКИ ПОД БУДУЩИЕ ТОВАРЫ (ЯЧЕЙКИ 10–30) ---
+    // --- ЗАГОТОВКИ ПОД БУДУЩИЕ ТОВАРЫ (ЯЧЕЙКИ 11–30) ---
     { code: "", title: "", description: "", image: "images/product-05.webp", orderUrl: "", orderText: "Замовити", detailsUrl: "", detailsText: "Дізнатися більше" },
     { code: "", title: "", description: "", image: "images/product-06.webp", orderUrl: "", orderText: "Замовити", detailsUrl: "", detailsText: "Дізнатися більше" },
     { code: "", title: "", description: "", image: "images/product-07.webp", orderUrl: "", orderText: "Замовити", detailsUrl: "", detailsText: "Дізнатися більше" },
