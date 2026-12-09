@@ -118,7 +118,31 @@ const PRODUCTS = [
         detailsText: "Дізнатися більше"
     },
 
-    // --- ЗАГОТОВКИ ПОД БУДУЩИЕ ТОВАРЫ (ЯЧЕЙКИ 11–30) ---
+    // --- ЯЧЕЙКА 11: Hair Code ---
+    {
+        code: "Hair Code",
+        title: "Hair Code",
+        description: "Кондиціонуючий шампунь «2 в 1» для кучерявого волосся + Спрей для ідеальних локонів",
+        image: "images/hair_code.jpg",
+        orderUrl: "https://mihi.care/multiple/customer-purchase/fcac4c27592c6245159bcac0a6212b093d37ce61fe950d3af226a06046884081?referral_code=100001",
+        orderText: "Замовити",
+        detailsUrl: "https://mihi.care/ua/p-2866-031701/hair?referral_code=100001",
+        detailsText: "Дізнатися більше"
+    },
+
+    // --- ЯЧЕЙКА 12: Body Correct ---
+    {
+        code: "Body Correct",
+        title: "Body Correct",
+        description: "Чотири засоби - один BODY CORRECT. Перетвори звичайний догляд на улюблений SPA-ритуал!",
+        image: "images/body_correct.jpg",
+        orderUrl: "https://mihi.care/multiple/customer-purchase/5244896aaab56d660692231aa15dcdec020d795a949b0229271a493e8a348303?referral_code=100001",
+        orderText: "Замовити",
+        detailsUrl: "https://mihi.care/ua/skin-sculpt?referral_code=100001",
+        detailsText: "Дізнатися більше"
+    },
+
+    // --- ЗАГОТОВКИ ПОД БУДУЩИЕ ТОВАРЫ (ЯЧЕЙКИ 13–30) ---
     { code: "", title: "", description: "", image: "images/product-05.webp", orderUrl: "", orderText: "Замовити", detailsUrl: "", detailsText: "Дізнатися більше" },
     { code: "", title: "", description: "", image: "images/product-06.webp", orderUrl: "", orderText: "Замовити", detailsUrl: "", detailsText: "Дізнатися більше" },
     { code: "", title: "", description: "", image: "images/product-07.webp", orderUrl: "", orderText: "Замовити", detailsUrl: "", detailsText: "Дізнатися більше" },
