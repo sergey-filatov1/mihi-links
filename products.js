@@ -142,7 +142,19 @@ const PRODUCTS = [
         detailsText: "Дізнатися більше"
     },
 
-    // --- ЗАГОТОВКИ ПОД БУДУЩИЕ ТОВАРЫ (ЯЧЕЙКИ 13–30) ---
+    // --- ЯЧЕЙКА 13: Sleep Complex Hot Chocolate ---
+    {
+        code: "100237",
+        title: "Sleep Complex Hot Chocolate",
+        description: "Твій новий улюблений ритуал перед сном. Шоколад, який хочеться повторити!",
+        image: "images/sleep_complex_hot_chocolate.jpg",
+        orderUrl: "https://mihi.care/multiple/customer-purchase/ad00e8bf47131f1dfb0f8e187bd91d07a7bb73bf3ad493f02deb533645924c77?referral_code=100001",
+        orderText: "Замовити",
+        detailsUrl: "https://mihi.care/ua/p-2836-100237?referral_code=100001",
+        detailsText: "Дізнатися більше"
+    },
+
+    // --- ЗАГОТОВКИ ПОД БУДУЩИЕ ТОВАРЫ (ЯЧЕЙКИ 14–30) ---
     { code: "", title: "", description: "", image: "images/product-05.webp", orderUrl: "", orderText: "Замовити", detailsUrl: "", detailsText: "Дізнатися більше" },
     { code: "", title: "", description: "", image: "images/product-06.webp", orderUrl: "", orderText: "Замовити", detailsUrl: "", detailsText: "Дізнатися більше" },
     { code: "", title: "", description: "", image: "images/product-07.webp", orderUrl: "", orderText: "Замовити", detailsUrl: "", detailsText: "Дізнатися більше" },
