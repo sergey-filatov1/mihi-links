@@ -154,7 +154,19 @@ const PRODUCTS = [
         detailsText: "Дізнатися більше"
     },
 
-    // --- ЗАГОТОВКИ ПОД БУДУЩИЕ ТОВАРЫ (ЯЧЕЙКИ 14–30) ---
+    // --- ЯЧЕЙКА 14: Perfume Galaxy ---
+    {
+        code: "040119",
+        title: "Perfume Galaxy",
+        description: "Perfume Galaxy, 50 ml. Аромат, про який запитають.",
+        image: "images/galaxy.jpg",
+        orderUrl: "https://mihi.care/multiple/customer-purchase/0463e1583790da9ccdd6f9550ce8667d756dad3e6d2e76cb511731375b38d4e9?referral_code=100001",
+        orderText: "Замовити",
+        detailsUrl: "https://mihi.care/ua/p-2835-040119/perfume?referral_code=100001",
+        detailsText: "Дізнатися більше"
+    },
+
+    // --- ЗАГОТОВКИ ПОД БУДУЩИЕ ТОВАРЫ (ЯЧЕЙКИ 15–30) ---
     { code: "", title: "", description: "", image: "images/product-05.webp", orderUrl: "", orderText: "Замовити", detailsUrl: "", detailsText: "Дізнатися більше" },
     { code: "", title: "", description: "", image: "images/product-06.webp", orderUrl: "", orderText: "Замовити", detailsUrl: "", detailsText: "Дізнатися більше" },
     { code: "", title: "", description: "", image: "images/product-07.webp", orderUrl: "", orderText: "Замовити", detailsUrl: "", detailsText: "Дізнатися більше" },
