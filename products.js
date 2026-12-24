@@ -1,15 +1,15 @@
 const PRODUCTS = [
-    // --- ЯЧЕЙКА 01: Face Architect ---
-    {
-        code: "Face Architect",
-        title: "Face Architect — Інноваційний антивіковий догляд",
-        description: "Відновлення молодості та чіткого контуру обличчя.",
-        image: "images/face-architect.webp",
-        orderUrl: "https://mihi.care/multiple/customer-purchase/11781ff7610a3d80351260abfa9b2f678ef5a44e93bc9cf52889d705fdc0c627?referral_code=100001",
-        orderText: "Замовити",
-        detailsUrl: "https://mihi.care/ua/face-architect?referral_code=100001",
-        detailsText: "Дізнатися більше"
-    },
+    // // --- ЯЧЕЙКА 01: Face Architect ---
+    // {
+    //     code: "Face Architect",
+    //     title: "Face Architect — Інноваційний антивіковий догляд",
+    //     description: "Відновлення молодості та чіткого контуру обличчя.",
+    //     image: "images/face-architect.webp",
+    //     orderUrl: "https://mihi.care/multiple/customer-purchase/11781ff7610a3d80351260abfa9b2f678ef5a44e93bc9cf52889d705fdc0c627?referral_code=100001",
+    //     orderText: "Замовити",
+    //     detailsUrl: "https://mihi.care/ua/face-architect?referral_code=100001",
+    //     detailsText: "Дізнатися більше"
+    // },
     // --- ЯЧЕЙКА 02: Skin Renew ---
     {
         code: "Skin Renew",
