@@ -53,7 +53,7 @@ const PRODUCTS = [
         description: "Нова колекція ароматів Voyage Collection від mihi",
         image: "images/aragon&bordeaux.jpg",
         orderUrl: "https://mihi.care/multiple/customer-purchase/95f0500ebb3148aa369a06bf66aa4a27cc13e24f626ec0aa2e64d1db84756654?referral_code=100001",
-        orderText: "Замовити для неї та неї (Aragon + Bordeaux)",
+        orderText: "Замовити для нього та неї (Aragon + Bordeaux)",
         detailsUrl: "https://mihi.care/multiple/customer-purchase/8504a75c330215ff3c162edab03f7da1c9032b10bc7f8cff8d0c6d74cdef43e0?referral_code=100001",
         detailsText: "Замовити для неї (Bordeaux)"
     },
