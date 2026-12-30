@@ -166,7 +166,31 @@ const PRODUCTS = [
         detailsText: "Дізнатися більше"
     },
 
-    // --- ЗАГОТОВКИ ПОД БУДУЩИЕ ТОВАРЫ (ЯЧЕЙКИ 15–30) ---
+    // --- ЯЧЕЙКА 15: Clean Home ---
+    {
+        code: "210622",
+        title: "Набір Clean Home",
+        description: "Набір із 5 помічників для прибирання дому",
+        image: "images/clean home.jpg",
+        orderUrl: "https://mihi.care/multiple/customer-purchase/e5f7566b8b68c891fb443d8f5f9e3e0669649cddbcb285cf94cb92a01d9f4458?referral_code=100001",
+        orderText: "Замовити",
+        detailsUrl: "https://mihi.care/ua/p-2917-210622/sets?referral_code=100001",
+        detailsText: "Дізнатися більше"
+    },
+
+    // --- ЯЧЕЙКА 16: Hair Architect ---
+    {
+        code: "210618",
+        title: "Набір Hair Architect",
+        description: "Шампунь, бальзам і термоспрей — три помічники для волосся, яке хочеться носити розпущеним, а не ховати в пучок.",
+        image: "images/hair architect.jpg",
+        orderUrl: "https://mihi.care/multiple/customer-purchase/76740af838f23df488f890022e91c42b545ca738188d83c1821918ca5d61ad15?referral_code=100001",
+        orderText: "Замовити",
+        detailsUrl: "https://mihi.care/ua/p-2913-210618/sets?referral_code=100001",
+        detailsText: "Дізнатися більше"
+    },
+
+    // --- ЗАГОТОВКИ ПОД БУДУЩИЕ ТОВАРЫ (ЯЧЕЙКИ 16–30) ---
     { code: "", title: "", description: "", image: "images/product-05.webp", orderUrl: "", orderText: "Замовити", detailsUrl: "", detailsText: "Дізнатися більше" },
     { code: "", title: "", description: "", image: "images/product-06.webp", orderUrl: "", orderText: "Замовити", detailsUrl: "", detailsText: "Дізнатися більше" },
     { code: "", title: "", description: "", image: "images/product-07.webp", orderUrl: "", orderText: "Замовити", detailsUrl: "", detailsText: "Дізнатися більше" },
