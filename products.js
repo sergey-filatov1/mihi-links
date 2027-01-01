@@ -190,7 +190,7 @@ const PRODUCTS = [
         detailsText: "Дізнатися більше"
     },
 
-    // --- ЗАГОТОВКИ ПОД БУДУЩИЕ ТОВАРЫ (ЯЧЕЙКИ 16–30) ---
+    // --- ЗАГОТОВКИ ПОД БУДУЩИЕ ТОВАРЫ (ЯЧЕЙКИ 17–30) ---
     { code: "", title: "", description: "", image: "images/product-05.webp", orderUrl: "", orderText: "Замовити", detailsUrl: "", detailsText: "Дізнатися більше" },
     { code: "", title: "", description: "", image: "images/product-06.webp", orderUrl: "", orderText: "Замовити", detailsUrl: "", detailsText: "Дізнатися більше" },
     { code: "", title: "", description: "", image: "images/product-07.webp", orderUrl: "", orderText: "Замовити", detailsUrl: "", detailsText: "Дізнатися більше" },
